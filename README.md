@@ -1,5 +1,5 @@
 # 💫 Hi 👋, I'm Ahana Singh
-**A passionate Cloud Engineer || DevOps Engineer || Kafka Admin from India**
+**A passionate Web Developer || Software Engineer from India**
 
 Email Me 👉 ✉️ **ahana0212singh@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
