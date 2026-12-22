@@ -7,7 +7,7 @@ Email Me 👉 ✉️ **ahana0212singh@gmail.com** For Collaboration/Project or A
 - 💬 **Ask me about:** Collaboration, Tech Support
 - 📫 **How to reach me:** ahana0212singh@gmail.com
 - 😄 **Pronouns:** her/she
-- ⚡ **Fun fact:** I Love Tech and Tech Love Me
+
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ahana-singh02) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ahana0212singh@gmail.com) 
@@ -31,8 +31,6 @@ Email Me 👉 ✉️ **ahana0212singh@gmail.com** For Collaboration/Project or A
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Aahana0212&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
 [![](https://komarev.com/ghpvc/?username=Aahana0212&icon=0&color=0)](https://visitcount.itsvg.in)
